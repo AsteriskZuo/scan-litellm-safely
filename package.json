@@ -1,0 +1,22 @@
+{
+  "name": "scan-litellm",
+  "version": "1.0.0",
+  "description": "Scan local machine for compromised litellm PyPI package (supply chain attack, March 2025)",
+  "main": "dist/scanner.js",
+  "bin": {
+    "scan-litellm": "dist/scanner.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "scan": "tsc && node dist/scanner.js",
+    "scan:home": "tsc && node dist/scanner.js ~"
+  },
+  "keywords": ["litellm", "security", "scanner", "supply-chain"],
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}

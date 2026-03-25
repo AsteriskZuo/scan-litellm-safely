@@ -1,4 +1,4 @@
-# scan-litellm — litellm Supply Chain Attack Scanner
+# scan-litellm-safely — litellm Supply Chain Attack Scanner
 
 **[中文版本 (Chinese)](README.zh-CN.md)**
 
@@ -94,7 +94,7 @@ The scanner covers **7 dimensions**:
 
 ```bash
 git clone <repo-url>
-cd scan-litellm
+cd scan-litellm-safely
 npm install
 npm run build
 ```

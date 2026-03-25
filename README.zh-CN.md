@@ -1,4 +1,4 @@
-# scan-litellm — litellm 供应链攻击扫描工具
+# scan-litellm-safely — litellm 供应链攻击扫描工具
 
 **[English Version](README.md)**
 
@@ -94,7 +94,7 @@
 
 ```bash
 git clone <repo-url>
-cd scan-litellm
+cd scan-litellm-safely
 npm install
 npm run build
 ```

@@ -1,15 +1,16 @@
 {
-  "name": "scan-litellm",
+  "name": "scan-litellm-safely",
   "version": "1.0.0",
   "description": "Scan local machine for compromised litellm PyPI package (supply chain attack, March 2025)",
   "main": "dist/scanner.js",
   "bin": {
-    "scan-litellm": "dist/scanner.js"
+    "scan-litellm-safely": "dist/scanner.js"
   },
   "scripts": {
     "build": "tsc",
     "scan": "tsc && node dist/scanner.js",
-    "scan:home": "tsc && node dist/scanner.js ~"
+    "scan:home": "tsc && node dist/scanner.js ~",
+    "test": "npx tsc src/scanner.ts --ignoreConfig --types node --module nodenext --moduleResolution nodenext --target es2022 --outDir dist > test.log"
   },
   "keywords": ["litellm", "security", "scanner", "supply-chain"],
   "author": "",
